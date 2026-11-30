@@ -56,6 +56,7 @@ It must provide secure access for patients, doctors, administrators, and staff w
 <img width="908" height="739" alt="image" src="https://github.com/user-attachments/assets/5be871b6-fdce-4c9c-b750-f64a089a0af4" />
 
 ## PACKAGE DIAGRAM:
+<img width="952" height="745" alt="Screenshot 2026-11-30 122919" src="https://github.com/user-attachments/assets/c20c5c1b-e619-4bd5-bea7-817bc837f4b9" />
 
 
 ## RESULT:
